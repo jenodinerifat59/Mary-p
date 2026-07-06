@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+header {
+    background-color: #FFF8F3;
+
+}
+
+header>div {
+    background-image: url(./images/developer.png), url(./images/header_bg.png);
+    background-repeat: no-repeat;
+    background-position: left, right bottom;
+}
+
+header nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 0px;
+    display: flex;
+    justify-content: space-between;
+
+    h2 {
+        font-size: 45px;
+        font-weight: 900;
+        color: #181818;
+    }
+
+    ul {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        list-style: none;
+        gap: 51px;
+
+        li {
+            font-size: 20px;
+            font-weight: 300;
+
+            a {
+                text-decoration: none;
+            }
+        }
+
+        button {
+            background-color: #FD6E0A;
+            padding: 8px 13px 9px 16px;
+            border-radius: 5px;
+            border: none;
+            color: #FFFFFF;
+            font-size: 20px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    }
+}
+
+/* ========= */
+.btn1 {
+    background-color: #FD6E0A;
+    padding: 8px 13px 9px 16px;
+    border-radius: 5px;
+    border: none;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #fff;
+        color: #FD6E0A;
+        border: 1px solid #FD6E0A;
+    }
+}
+
+img {
+    width: 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero .hero-left-p-1 {
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+}
+
+.hero .hero-left-p-2 {
+    font-size: 18px;
+    font-weight: 300;
+    color: #757575;
+    line-height: 30px;
+    max-width: 555px;
+    margin-bottom: 30px;
+}
+
+.hero .right img {
+    margin: 10px;
+    width: 584px;
+    height: 676px;
+    padding: 0;
+}
+
+.hero h1 {
+    font-size: 85px;
+    font-weight: 700;
+    color: #181818;
+    margin-bottom: 20px;
+}
+
+.btn2 {
+    background-color: #FFFFFF;
+    padding: 8px 13px 9px 16px;
+    border-radius: 5px;
+    border: 1px solid #FD6E0A;
+    color: #FD6E0A;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #FD6E0A;
+        color: #FFFFFF;
+    }
+}
+
+.hero .left .btn {
+    display: flex;
+    gap: 30px;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
